@@ -1,0 +1,13 @@
+SERVER LOG REPORT
+Total lines: 20
+Total words (all fields): 104
+Total characters (including newlines): 1056
+INFO: 10
+WARNING: 6
+ERROR: 4
+Top five words (messages only):
+request: 10
+successfully: 6
+completed: 6
+server: 4
+memory: 4

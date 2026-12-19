@@ -1,0 +1,60 @@
+Original rows: 18
+Unique orders: 16
+
+North orders of at least 500 (loc):
+               Date Region     Category  ... Units_Sold  Unit_Price  Total_Sales
+Order_ID                                 ...                                    
+101      2026-11-01  North   Stationery  ...        8.0        75.0        600.0
+104      2026-11-02  North  Accessories  ...        3.0       450.0       1350.0
+106      2026-11-03  North  Electronics  ...        4.0       780.0       3120.0
+108      2026-11-04  North  Accessories  ...        6.0       150.0        900.0
+110      2026-11-05  North  Electronics  ...        2.0       350.0        700.0
+
+[5 rows x 7 columns]
+
+First three orders (iloc):
+               Date Region     Category  ... Units_Sold  Unit_Price  Total_Sales
+Order_ID                                 ...                                    
+101      2026-11-01  North   Stationery  ...        8.0        75.0        600.0
+102      2026-11-01  South  Electronics  ...        5.0       350.0       1750.0
+103      2026-11-02   East   Stationery  ...       12.0        20.0        240.0
+
+[3 rows x 7 columns]
+
+Summary by Region
+           sum     mean  count
+Region                        
+East    1140.0   380.00      3
+North   7005.0  1000.71      7
+South   3550.0  1183.33      3
+West    2962.5   987.50      3
+
+Summary by Category
+                sum     mean  count
+Category                           
+Accessories  4800.0  1200.00      4
+Electronics  5795.0  1448.75      4
+Stationery   4062.5   507.81      8
+
+Summary by Region, Category
+                       sum     mean  count
+Region Category                           
+East   Stationery   1140.0   380.00      3
+North  Accessories  2250.0  1125.00      2
+       Electronics  4045.0  1348.33      3
+       Stationery    710.0   355.00      2
+South  Electronics  1750.0  1750.00      1
+       Stationery   1800.0   900.00      2
+West   Accessories  2550.0  1275.00      2
+       Stationery    412.5   412.50      1
+
+Descriptive statistics:
+       Units_Sold  Unit_Price  Total_Sales
+count       16.00       16.00        16.00
+mean         5.94      207.50       916.09
+std          2.90      211.15       754.64
+min          2.00       20.00       110.00
+25%          3.75       75.00       403.12
+50%          5.50      112.50       687.50
+75%          8.00      350.00      1237.50
+max         12.00      780.00      3120.00
